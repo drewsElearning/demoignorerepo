@@ -216,3 +216,90 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# ------------------------
+# OS FILES
+# ------------------------
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ------------------------
+# IDE / EDITOR
+# ------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*.code-workspace
+
+# ------------------------
+# LOGS
+# ------------------------
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ------------------------
+# ENV / SECRETS (IMPORTANT)
+# ------------------------
+.env
+.env.*
+*.key
+*.pem
+
+# ------------------------
+# DEPENDENCIES
+# ------------------------
+node_modules/
+vendor/
+
+# ------------------------
+# BUILD OUTPUT / ARTIFACTS
+# ------------------------
+dist/
+build/
+out/
+bin/
+target/
+
+# ------------------------
+# TEMP / CACHE FILES
+# ------------------------
+*.tmp
+*.temp
+*.cache
+.cache/
+.tmp/
+
+# ------------------------
+# PYTHON
+# ------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+
+# ------------------------
+# TEST / COVERAGE
+# ------------------------
+coverage/
+.coverage
+htmlcov/
+
+# ------------------------
+# DATABASE / LOCAL FILES
+# ------------------------
+*.sqlite
+*.db
+
+# ------------------------
+# MISC
+# ------------------------
+*.bak
+*.backup
+*.old
